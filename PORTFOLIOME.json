@@ -1,0 +1,19 @@
+{
+  "title": "CribCam",
+  "subtitle": "Conceptual smart home surveillance system",
+  "description": "A class project focused on designing a home surveillance system with multi-camera input, motion detection, facial recognition, and real-time alerts. Delivered through detailed design documentation including system architecture, backend microservices, and AWS cloud integrations.",
+  "technologies": [
+    "AWS S3",
+    "AWS RDS",
+    "AWS Cognito",
+    "AWS CloudFront",
+    "AWS MediaConvert",
+    "Microservices",
+    "UI/UX Design"
+  ],
+  "links": {
+    "github": "https://github.com/O-xix/CribCam",
+    "demo": ""
+  },
+  "thumbnail": "cribcam.png"
+}
